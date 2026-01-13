@@ -1,6 +1,6 @@
 # ArduinoUno_RGB-LED_Ultrasonic_Dynamic_Anim
 ----------------------------------------
-by Meta_4 2022.01 / meta_4@massmulti.org
+by Meta_4 2022.01 / meta_4@3dlibre.com
 
 - LED PWM pins R:9 G:10 B:11
 - HR-SC04 pins Trig:4 Echo:3 (1 to 50cm)
