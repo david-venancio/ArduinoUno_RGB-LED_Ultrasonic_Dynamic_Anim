@@ -48,7 +48,7 @@ void loop()
     log_timer_k=0;
     last_range = ultrasonic.Ranging(CM);
     Serial.print(last_range);
-    //using the the log_timer var to also time the sensor read = realtime answer+log.
+    //using the log_timer var to also time the sensor read = realtime answer+log.
     //wanted : close = slow anim, distant or nothing = fast anim
     if(last_range < WHAT_IS_CLOSE){
       speed = 20000;
